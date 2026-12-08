@@ -34,8 +34,9 @@ def get_min_max_by_time(hour=None, minute=None):
     if minute is None:
         minute = time_bj.minute
     time_rate = min((hour * 60 + minute) / (22 * 60), 1)
-    min_step = get_int_value_default(config, 'MIN_STEP', 18000)
-    max_step = get_int_value_default(config, 'MAX_STEP', 25000)
+    # 直接在代码中设置步数范围，无需修改 Secret CONFIG
+    min_step = 8000
+    max_step = 10000
     return int(time_rate * min_step), int(time_rate * max_step)
 
 
