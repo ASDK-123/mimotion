@@ -1,14 +1,10 @@
 多账号执行间隔：5.0
-===== DEBUG 设备列表原始返回 =====
-status: 500
-设备数量: 0
-原始内容: {"code":-50000,"message":"Failed to process the request. Detailed error message has been logged on server side."}
-===== DEBUG END =====
-[2026-12-30 15:03:44]
+查询设备列表异常: HTTPSConnectionPool(host='api-mifit-cn.huami.com', port=443): Read timed out. (read timeout=60)
+[2026-12-31 01:41:55]
 [1/1]账号：314****.com
 使用加密保存的app_token
-已设置为随机步数范围(5472~6840) 随机值:5825
-修改步数（5825）[success]
+已设置为随机步数范围(612~765) 随机值:725
+修改步数（725）[success]
 
 
 执行账号总数1，成功：1，失败：0
