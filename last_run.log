@@ -4,11 +4,11 @@ status: 500
 设备数量: 0
 原始内容: {"code":-50000,"message":"Failed to process the request. Detailed error message has been logged on server side."}
 ===== DEBUG END =====
-[2027-01-02 13:58:17]
+[2027-01-03 00:56:46]
 [1/1]账号：314****.com
 使用加密保存的app_token
-已设置为随机步数范围(5078~6348) 随机值:5527
-修改步数（5527）[success]
+已设置为随机步数范围(339~424) 随机值:393
+修改步数（393）[success]
 
 
 执行账号总数1，成功：1，失败：0
